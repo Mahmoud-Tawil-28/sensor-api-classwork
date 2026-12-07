@@ -1,0 +1,8 @@
+﻿........                                                                 [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\PC\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\c16c9528-4258-4c85-aa78-bb68787697b6\5dd5c85a-d485-4033-917e-fd5f3399bbc5\scratch-2026-12-07-2925ec\sensor-api\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8 passed, 1 warning in 1.05s
